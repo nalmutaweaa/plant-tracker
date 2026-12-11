@@ -94,5 +94,5 @@ Plant activity records are also stored in CSV format.
 
 ## Links
 Streamlit: https://planttrackerapp.streamlit.app/
-Github: https://github.com/nalmutaweaa/DSB3.git
+Github: https://github.com/nalmutaweaa/plant-tracker
 Video: https://drive.google.com/file/d/1n0c-ySZRLoIpcUU1gpLwCKxKc0qNtczE/view?usp=sharing
